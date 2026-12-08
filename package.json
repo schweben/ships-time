@@ -15,8 +15,8 @@
     "@vitest/coverage-v8": "^4.1.2",
     "jsdom": "^26.0.0",
     "sass": "^1.98.0",
-    "vite": "^8.0.16",
-    "vitest": "^4.1.2"
+    "vite": "^8.4.2",
+    "vitest": "^4.1.11"
   },
   "overrides": {
     "tinyglobby": {
